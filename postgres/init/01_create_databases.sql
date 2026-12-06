@@ -1,0 +1,5 @@
+CREATE USER mlflow WITH PASSWORD 'mlflow';
+CREATE DATABASE mlflow OWNER mlflow;
+
+CREATE USER churn WITH PASSWORD 'churn';
+CREATE DATABASE churn OWNER churn;

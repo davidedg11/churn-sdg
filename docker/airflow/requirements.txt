@@ -1,0 +1,6 @@
+scikit-learn==1.9.1
+xgboost==3.4.1
+numpy==2.5.5
+pandas==3.1.2
+psycopg[binary]==3.3.9
+mlflow-skinny==3.18.0

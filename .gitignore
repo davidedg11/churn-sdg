@@ -1,0 +1,11 @@
+data/
+models/
+logs/
+.env
+__pycache__/
+.ipynb_checkpoints/
+.vscodeconfig/airflow.cfg
+mlruns/
+config/airflow.cfg
+*.egg-info/
+.vscode/
